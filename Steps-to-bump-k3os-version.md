@@ -19,7 +19,8 @@ git commit -m "K3OS base: Bump to ${NEW_K3OS_VERSION}"
 # Pick all changes on the installer side
 git cherry-pick $(echo ${k3os_commits})
 
-# resolve conflicts if there's any
+# Resolve conflicts if there's any
+# Build, test, and make any adaptation to the newer version if required
 
 # Submit a PR
 ```
