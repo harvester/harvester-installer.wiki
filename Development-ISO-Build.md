@@ -1,1 +1,1 @@
-The latest Harvester ISO can be download via [here](https://releases.rancher.com/harvester/master/harvester-amd64.iso), the CI will auto-build the latest ISO image upon every PR merge.
+The latest Harvester ISO can be download via [here](https://releases.rancher.com/harvester/master/harvester-master-amd64.iso), the CI will auto-build the latest ISO image upon every PR merge.
